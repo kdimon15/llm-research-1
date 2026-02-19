@@ -1,0 +1,13 @@
+{
+  "experiment_name": "baseline_rloo",
+  "method": "Baseline-RLOO",
+  "run_name": "pg_rloo_baseline_mlp_64x64_seed43",
+  "seed": 43,
+  "total_episodes": 600,
+  "solve_threshold": 475.0,
+  "convergence_episode": null,
+  "best_eval_avg": 469.0,
+  "last_eval_avg": 389.8,
+  "best_train_avg": 295.76,
+  "last_train_avg": 245.48
+}

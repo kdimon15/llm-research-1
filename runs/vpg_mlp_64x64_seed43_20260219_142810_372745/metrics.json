@@ -1,0 +1,146 @@
+[
+  {
+    "episode": 25,
+    "train_avg": 24.32,
+    "eval_avg": 35.5,
+    "beta": 0.0
+  },
+  {
+    "episode": 50,
+    "train_avg": 27.36,
+    "eval_avg": 123.4,
+    "beta": 0.0
+  },
+  {
+    "episode": 75,
+    "train_avg": 36.0,
+    "eval_avg": 61.6,
+    "beta": 0.0
+  },
+  {
+    "episode": 100,
+    "train_avg": 31.92,
+    "eval_avg": 74.9,
+    "beta": 0.0
+  },
+  {
+    "episode": 125,
+    "train_avg": 40.8,
+    "eval_avg": 97.0,
+    "beta": 0.0
+  },
+  {
+    "episode": 150,
+    "train_avg": 48.44,
+    "eval_avg": 151.0,
+    "beta": 0.0
+  },
+  {
+    "episode": 175,
+    "train_avg": 52.36,
+    "eval_avg": 76.1,
+    "beta": 0.0
+  },
+  {
+    "episode": 200,
+    "train_avg": 62.96,
+    "eval_avg": 150.3,
+    "beta": 0.0
+  },
+  {
+    "episode": 225,
+    "train_avg": 84.6,
+    "eval_avg": 157.9,
+    "beta": 0.0
+  },
+  {
+    "episode": 250,
+    "train_avg": 81.28,
+    "eval_avg": 170.3,
+    "beta": 0.0
+  },
+  {
+    "episode": 275,
+    "train_avg": 90.56,
+    "eval_avg": 167.4,
+    "beta": 0.0
+  },
+  {
+    "episode": 300,
+    "train_avg": 105.6,
+    "eval_avg": 258.9,
+    "beta": 0.0
+  },
+  {
+    "episode": 325,
+    "train_avg": 137.2,
+    "eval_avg": 282.5,
+    "beta": 0.0
+  },
+  {
+    "episode": 350,
+    "train_avg": 148.56,
+    "eval_avg": 307.1,
+    "beta": 0.0
+  },
+  {
+    "episode": 375,
+    "train_avg": 168.56,
+    "eval_avg": 337.2,
+    "beta": 0.0
+  },
+  {
+    "episode": 400,
+    "train_avg": 193.16,
+    "eval_avg": 427.6,
+    "beta": 0.0
+  },
+  {
+    "episode": 425,
+    "train_avg": 244.6,
+    "eval_avg": 471.1,
+    "beta": 0.0
+  },
+  {
+    "episode": 450,
+    "train_avg": 243.08,
+    "eval_avg": 434.6,
+    "beta": 0.0
+  },
+  {
+    "episode": 475,
+    "train_avg": 253.04,
+    "eval_avg": 440.3,
+    "beta": 0.0
+  },
+  {
+    "episode": 500,
+    "train_avg": 256.72,
+    "eval_avg": 366.7,
+    "beta": 0.0
+  },
+  {
+    "episode": 525,
+    "train_avg": 256.12,
+    "eval_avg": 403.2,
+    "beta": 0.0
+  },
+  {
+    "episode": 550,
+    "train_avg": 253.36,
+    "eval_avg": 390.2,
+    "beta": 0.0
+  },
+  {
+    "episode": 575,
+    "train_avg": 247.48,
+    "eval_avg": 347.1,
+    "beta": 0.0
+  },
+  {
+    "episode": 600,
+    "train_avg": 259.56,
+    "eval_avg": 347.6,
+    "beta": 0.0
+  }
+]

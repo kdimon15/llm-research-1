@@ -1,0 +1,13 @@
+{
+  "experiment_name": "entropy_decay_value",
+  "method": "Baseline-value+Entropy",
+  "run_name": "pg_value_entropy_decay_mlp_64x64_seed42",
+  "seed": 42,
+  "total_episodes": 600,
+  "solve_threshold": 475.0,
+  "convergence_episode": 450,
+  "best_eval_avg": 500.0,
+  "last_eval_avg": 485.4,
+  "best_train_avg": 359.24,
+  "last_train_avg": 359.24
+}

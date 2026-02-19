@@ -1,0 +1,50 @@
+{
+  "env_id": "CartPole-v1",
+  "episodes": 600,
+  "gamma": 0.99,
+  "lr": 0.0007,
+  "lr_schedule": {
+    "mode": "none"
+  },
+  "log_every": 25,
+  "eval_episodes": 10,
+  "solve_threshold": 475.0,
+  "save_dir": "runs",
+  "device": "mps",
+  "max_workers": 10,
+  "clean_runs": true,
+  "save_video": true,
+  "plot_curves_per_run": false,
+  "update_batch_episodes": 4,
+  "advantage_normalize": true,
+  "clip_grad_norm": 1.0,
+  "baseline": {
+    "mode": "value"
+  },
+  "baseline_alpha": 0.05,
+  "baseline_warmup_episodes": 10,
+  "value_model": {
+    "hidden_sizes": [
+      64,
+      64
+    ]
+  },
+  "value_lr": 0.001,
+  "value_coef": 0.5,
+  "experiment_name": "baseline_value",
+  "display_name": "PG + baseline: value function",
+  "method": "Baseline-value",
+  "run_name": "pg_value_baseline_mlp_64x64_seed44",
+  "seed": 44,
+  "model": {
+    "hidden_sizes": [
+      64,
+      64
+    ]
+  },
+  "entropy": {
+    "mode": "none"
+  },
+  "obs_dim": 4,
+  "act_dim": 2
+}

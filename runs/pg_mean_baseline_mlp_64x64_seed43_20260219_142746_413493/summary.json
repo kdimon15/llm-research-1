@@ -1,0 +1,13 @@
+{
+  "experiment_name": "baseline_running_mean",
+  "method": "Baseline-mean",
+  "run_name": "pg_mean_baseline_mlp_64x64_seed43",
+  "seed": 43,
+  "total_episodes": 600,
+  "solve_threshold": 475.0,
+  "convergence_episode": 575,
+  "best_eval_avg": 489.4,
+  "last_eval_avg": 462.6,
+  "best_train_avg": 285.96,
+  "last_train_avg": 270.56
+}

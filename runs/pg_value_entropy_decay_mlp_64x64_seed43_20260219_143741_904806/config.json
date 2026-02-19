@@ -1,0 +1,52 @@
+{
+  "env_id": "CartPole-v1",
+  "episodes": 600,
+  "gamma": 0.99,
+  "lr": 0.0007,
+  "lr_schedule": {
+    "mode": "none"
+  },
+  "log_every": 25,
+  "eval_episodes": 10,
+  "solve_threshold": 475.0,
+  "save_dir": "runs",
+  "device": "mps",
+  "max_workers": 10,
+  "clean_runs": true,
+  "save_video": true,
+  "plot_curves_per_run": false,
+  "update_batch_episodes": 4,
+  "advantage_normalize": true,
+  "clip_grad_norm": 1.0,
+  "baseline": {
+    "mode": "value"
+  },
+  "baseline_alpha": 0.05,
+  "baseline_warmup_episodes": 10,
+  "value_model": {
+    "hidden_sizes": [
+      64,
+      64
+    ]
+  },
+  "value_lr": 0.001,
+  "value_coef": 0.5,
+  "experiment_name": "entropy_decay_value",
+  "display_name": "Value baseline + \u044d\u043d\u0442\u0440\u043e\u043f\u0438\u044f: \u043b\u0438\u043d\u0435\u0439\u043d\u044b\u0439 \u0441\u043f\u0430\u0434",
+  "method": "Baseline-value+Entropy",
+  "run_name": "pg_value_entropy_decay_mlp_64x64_seed43",
+  "seed": 43,
+  "model": {
+    "hidden_sizes": [
+      64,
+      64
+    ]
+  },
+  "entropy": {
+    "mode": "linear",
+    "start": 0.02,
+    "end": 0.0
+  },
+  "obs_dim": 4,
+  "act_dim": 2
+}

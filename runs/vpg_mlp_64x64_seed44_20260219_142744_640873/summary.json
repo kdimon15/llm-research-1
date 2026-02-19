@@ -1,0 +1,13 @@
+{
+  "experiment_name": "vpg_ref",
+  "method": "VPG",
+  "run_name": "vpg_mlp_64x64_seed44",
+  "seed": 44,
+  "total_episodes": 600,
+  "solve_threshold": 475.0,
+  "convergence_episode": 500,
+  "best_eval_avg": 500.0,
+  "last_eval_avg": 455.3,
+  "best_train_avg": 314.24,
+  "last_train_avg": 314.24
+}

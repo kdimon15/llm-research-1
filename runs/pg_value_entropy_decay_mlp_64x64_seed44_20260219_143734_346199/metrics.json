@@ -1,0 +1,146 @@
+[
+  {
+    "episode": 25,
+    "train_avg": 20.92,
+    "eval_avg": 37.4,
+    "beta": 0.019198664440734557
+  },
+  {
+    "episode": 50,
+    "train_avg": 29.08,
+    "eval_avg": 46.5,
+    "beta": 0.018363939899833055
+  },
+  {
+    "episode": 75,
+    "train_avg": 34.12,
+    "eval_avg": 70.6,
+    "beta": 0.017529215358931552
+  },
+  {
+    "episode": 100,
+    "train_avg": 36.64,
+    "eval_avg": 84.6,
+    "beta": 0.01669449081803005
+  },
+  {
+    "episode": 125,
+    "train_avg": 34.4,
+    "eval_avg": 76.9,
+    "beta": 0.015859766277128547
+  },
+  {
+    "episode": 150,
+    "train_avg": 46.08,
+    "eval_avg": 90.3,
+    "beta": 0.015025041736227044
+  },
+  {
+    "episode": 175,
+    "train_avg": 51.84,
+    "eval_avg": 96.6,
+    "beta": 0.014190317195325543
+  },
+  {
+    "episode": 200,
+    "train_avg": 52.24,
+    "eval_avg": 97.5,
+    "beta": 0.01335559265442404
+  },
+  {
+    "episode": 225,
+    "train_avg": 61.16,
+    "eval_avg": 117.0,
+    "beta": 0.012520868113522538
+  },
+  {
+    "episode": 250,
+    "train_avg": 67.72,
+    "eval_avg": 172.6,
+    "beta": 0.011686143572621035
+  },
+  {
+    "episode": 275,
+    "train_avg": 83.8,
+    "eval_avg": 256.6,
+    "beta": 0.010851419031719533
+  },
+  {
+    "episode": 300,
+    "train_avg": 105.76,
+    "eval_avg": 325.1,
+    "beta": 0.01001669449081803
+  },
+  {
+    "episode": 325,
+    "train_avg": 110.2,
+    "eval_avg": 481.7,
+    "beta": 0.009181969949916529
+  },
+  {
+    "episode": 350,
+    "train_avg": 109.92,
+    "eval_avg": 363.8,
+    "beta": 0.008347245409015025
+  },
+  {
+    "episode": 375,
+    "train_avg": 147.76,
+    "eval_avg": 269.8,
+    "beta": 0.007512520868113524
+  },
+  {
+    "episode": 400,
+    "train_avg": 172.6,
+    "eval_avg": 326.7,
+    "beta": 0.006677796327212019
+  },
+  {
+    "episode": 425,
+    "train_avg": 212.4,
+    "eval_avg": 486.2,
+    "beta": 0.0058430717863105185
+  },
+  {
+    "episode": 450,
+    "train_avg": 239.52,
+    "eval_avg": 413.4,
+    "beta": 0.005008347245409016
+  },
+  {
+    "episode": 475,
+    "train_avg": 230.32,
+    "eval_avg": 301.6,
+    "beta": 0.004173622704507513
+  },
+  {
+    "episode": 500,
+    "train_avg": 181.12,
+    "eval_avg": 225.0,
+    "beta": 0.0033388981636060105
+  },
+  {
+    "episode": 525,
+    "train_avg": 214.04,
+    "eval_avg": 277.2,
+    "beta": 0.002504173622704508
+  },
+  {
+    "episode": 550,
+    "train_avg": 261.08,
+    "eval_avg": 349.6,
+    "beta": 0.0016694490818030053
+  },
+  {
+    "episode": 575,
+    "train_avg": 241.96,
+    "eval_avg": 379.5,
+    "beta": 0.0008347245409015026
+  },
+  {
+    "episode": 600,
+    "train_avg": 233.32,
+    "eval_avg": 298.1,
+    "beta": 0.0
+  }
+]
